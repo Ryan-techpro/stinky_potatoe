@@ -35,5 +35,4 @@ def reaction_time():
 
 	print (f"your hi skor is {hi_skor:.4f}")
 
-#print ("spam hi pls")
-if __name__=="__main__": reaction_time()
+if __name__=="__main__": reaction_time() 

@@ -1,0 +1,18 @@
++—————————+   +—————————+
+| •     • |   | •     • |
+| •     • |   | •  •  • |
+| •     • |   | •     • |
++—————————+   +—————————+
+
+
+
+
++——————————————————————————+
+|          Dice            |  <-- The Class Name
++——————————————————————————+
+| - sides (integer)        |  <-- Attribute: How big is it?
+| - current_value (int)    |  <-- Attribute: What did we roll?
++——————————————————————————+
+| + roll()                 |  <-- Method: Pick a random number
+| + show_dice()            |  <-- Method: Draw the dice face
++——————————————————————————+
